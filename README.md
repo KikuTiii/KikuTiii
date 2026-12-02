@@ -15,7 +15,7 @@ def Kikuti():
         "name": "Matheus kikuti Sousa",
         "age": 22,
         "work_place": "...",
-        "education": ("PROA", "42Sp", "SpTech"),
+        "education": ("42Sp", "SpTech", "FIAP"),
         "city": "São Paulo, SP, BR",
         "langs": ("Portuguese", "English"),
         "programming": ("C","Java","Python"),
